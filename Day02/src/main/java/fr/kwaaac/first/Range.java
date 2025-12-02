@@ -10,8 +10,8 @@ public record Range(long min, long max) {
     }
 
     public boolean isInvalid(String id) {
-        if(id.length() % 2 == 1) return false;
-        return id.substring(0, id.length()/2).equals(id.substring(id.length()/2));
+        if (id.length() % 2 == 1) return false;
+        return id.substring(0, id.length() / 2).equals(id.substring(id.length() / 2));
     }
 
     public long countInvalidIDs() {
